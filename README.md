@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-haskell-functional-services) | [README](https://github.com/simoouahbiGHALINOA/eco-haskell-functional-services#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-haskell-functional-services/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Haskell Functional Services
+
+**About 🧭:** Haskell Functional Services is an ECO-SYS project concept for 🧩 Languages and application stacks, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-haskell-functional-services/](https://simoouahbighalinoa.github.io/eco-haskell-functional-services/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧄
+
+🦦 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
